@@ -1,0 +1,41 @@
+# ─────────────────────────────────────────────────────────────────
+# AGENCIA INMOBILIARIA INTELIGENTE
+# Proyecto Final · Ironhack · 2025 · Koldo Zablaeta Aguirre
+# ─────────────────────────────────────────────────────────────────
+#
+# INSTALACIÓN:
+#   pip install -r requirements.txt
+#
+# MAC APPLE SILICON (M1/M2/M3) — usar en vez de tensorflow:
+#   pip install tensorflow-macos tensorflow-metal
+# ─────────────────────────────────────────────────────────────────
+
+# ── MACHINE LEARNING ─────────────────────────────────────────────
+tensorflow>=2.16.0
+xgboost>=2.0.0
+scikit-learn>=1.3.0
+
+# ── DATOS ────────────────────────────────────────────────────────
+pandas>=2.0.0
+numpy>=1.24.0
+
+# ── VISUALIZACIÓN ────────────────────────────────────────────────
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.15.0
+
+# ── RAG — PIPELINE 2 ─────────────────────────────────────────────
+pdfplumber>=0.10.0
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.4
+openai>=1.0.0
+
+# ── SEGURIDAD ────────────────────────────────────────────────────
+python-dotenv>=1.0.0
+
+# ── APP WEB ──────────────────────────────────────────────────────
+streamlit>=1.28.0
+
+# ── UTILIDADES ───────────────────────────────────────────────────
+joblib>=1.3.0
+jupyter>=1.0.0
